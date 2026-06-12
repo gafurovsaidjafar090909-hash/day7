@@ -88,16 +88,19 @@ $psize: 15px;
 }
 .d6
 {
+    
     margin-top: 100px;
     display: flex;
     gap: 30px;
     justify-content: center;
+   
     .d7
     {
         height: 250px;
         width: 300px;
         box-shadow: 1px 1px 4px gray;
         border-radius: 15px;
+      
     }
      .d5
     {
@@ -117,4 +120,5 @@ $psize: 15px;
     }
     
 }
+
 
