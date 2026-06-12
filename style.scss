@@ -1,0 +1,14 @@
+.box
+{
+    display: flex;
+    align-items: center
+    h1
+    {
+        color: red;
+    }
+    nav
+    {
+        display: flex;
+        gap: 20px;
+    }
+}

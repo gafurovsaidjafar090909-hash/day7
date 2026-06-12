@@ -1,0 +1,9 @@
+.box {
+  display: flex;
+  align-items: center h1;
+  align-items-color: red;
+}
+.box nav {
+  display: flex;
+  gap: 20px;
+}/*# sourceMappingURL=style.css.map */
